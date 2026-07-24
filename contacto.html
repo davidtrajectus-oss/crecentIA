@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — CrecentIA</title>
+  <meta
+    name="description"
+    content="Cuéntanos tu proyecto y te enviamos un presupuesto sin compromiso. Automatizaciones, presencia digital, ciberseguridad y más."
+  />
+  <link rel="canonical" href="https://crecentiadigital.com/contacto.html" />
+  <meta name="theme-color" content="#04060d" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CrecentIA" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:url" content="https://crecentiadigital.com/contacto.html" />
+  <meta property="og:title" content="Contacto — CrecentIA" />
+  <meta
+    property="og:description"
+    content="Cuéntanos tu proyecto y te enviamos un presupuesto sin compromiso. Automatizaciones, presencia digital, ciberseguridad y más."
+  />
+  <meta name="twitter:card" content="summary" />
+
+  <link
+    rel="preload"
+    href="assets/fonts/outfit-variable-latin.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  />
+  <link
+    rel="preload"
+    href="assets/fonts/dmsans-variable-latin.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  />
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=8" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <!-- Escena de fondo: señal orbital emitiendo ondas (gira con el scroll) -->
+  <canvas class="scene-canvas" data-scene="orbits" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="CrecentIA — Inicio"
+        >CrecentIA<small>Crecimiento y digitalización</small></a
+      >
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Navegación principal">
+        <ul class="primary-nav__list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="soluciones.html">Soluciones</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO CON SEÑAL ORBITAL -->
+    <section class="hero section">
+      <div class="container hero--globe hero--compact">
+        <div class="hero__content">
+          <p class="eyebrow">Contacto</p>
+          <h1>¿Crecemos <span class="text-gradient">juntos?</span></h1>
+          <p class="hero__subtitle">
+            Cuéntanos tu proyecto. Te escuchamos y te enviamos un presupuesto sin compromiso.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" aria-label="Formulario de contacto" style="padding-top: 0;">
+      <div class="wizard" style="margin-top: 0;">
+        <form
+          id="contact-form"
+          novalidate
+          method="POST"
+          action="https://api.web3forms.com/submit"
+        >
+          <div id="wizard-progress-wrap">
+            <div
+              class="wizard-progress-track"
+              id="wizard-progress"
+              role="progressbar"
+              aria-valuemin="1"
+              aria-valuemax="9"
+              aria-valuenow="1"
+              aria-label="Progreso del formulario de contacto"
+            >
+              <div class="wizard-progress-track__bar" id="wizard-progress-bar"></div>
+            </div>
+            <p class="wizard-progress-text">
+              Paso <span id="wizard-progress-current">1</span> de 9
+            </p>
+          </div>
+
+          <!-- 1. Empresa o emprendedor/a -->
+          <fieldset class="form-step" data-step="1">
+            <legend id="step1-legend">¿Eres empresa o emprendedor/a?</legend>
+            <div
+              class="option-group option-group--inline"
+              role="radiogroup"
+              aria-labelledby="step1-legend"
+            >
+              <label class="option-card">
+                <input type="radio" name="tipo" value="Empresa" />
+                <span>Empresa</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="tipo" value="Emprendedor/a" />
+                <span>Emprendedor/a</span>
+              </label>
+            </div>
+            <p class="form-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 2. Nombre -->
+          <fieldset class="form-step" data-step="2" hidden>
+            <legend id="step2-legend">¿Cuál es tu nombre o el de tu empresa?</legend>
+            <div class="field">
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                aria-labelledby="step2-legend"
+                autocomplete="name"
+              />
+            </div>
+            <p class="form-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 3. Objetivo principal -->
+          <fieldset class="form-step" data-step="3" hidden>
+            <legend id="step3-legend">¿Cuál es tu objetivo principal con este proyecto?</legend>
+            <div class="field">
+              <textarea
+                id="objetivo"
+                name="objetivo"
+                aria-labelledby="step3-legend"
+                rows="4"
+              ></textarea>
+            </div>
+            <p class="form-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 4. Servicios de interés (multi) -->
+          <fieldset class="form-step" data-step="4" hidden>
+            <legend id="step4-legend">¿Qué servicios te interesan?</legend>
+            <div class="option-group" role="group" aria-labelledby="step4-legend">
+              <label class="option-card">
+                <input type="checkbox" name="servicios" value="Creación/rediseño web" />
+                <span>Creación/rediseño web</span>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="servicios" value="Gestión de redes sociales" />
+                <span>Gestión de redes sociales</span>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="servicios" value="Automatización de procesos" />
+                <span>Automatización de procesos</span>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="servicios" value="Asesoramiento y estrategia" />
+                <span>Asesoramiento y estrategia</span>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="servicios" value="Kit Digital" />
+                <span>Kit Digital</span>
+              </label>
+            </div>
+            <p class="form-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 5. Presencia digital actual (multi) -->
+          <fieldset class="form-step" data-step="5" hidden>
+            <legend id="step5-legend">¿Tienes ya presencia digital?</legend>
+            <div class="option-group" role="group" aria-labelledby="step5-legend">
+              <label class="option-card">
+                <input type="checkbox" name="presencia" value="Página web" />
+                <span>Página web</span>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="presencia" value="Redes sociales" />
+                <span>Redes sociales</span>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="presencia" value="Tienda online" />
+                <span>Tienda online</span>
+              </label>
+              <label class="option-card">
+                <input type="checkbox" name="presencia" value="Nada todavía" />
+                <span>Nada todavía</span>
+              </label>
+            </div>
+            <p class="form-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 6. Sector -->
+          <fieldset class="form-step" data-step="6" hidden>
+            <legend id="step6-legend">¿En qué sector trabajas o quieres posicionarte?</legend>
+            <div class="field">
+              <input
+                type="text"
+                id="sector"
+                name="sector"
+                aria-labelledby="step6-legend"
+              />
+            </div>
+            <p class="form-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 7. Comentarios (opcional) -->
+          <fieldset class="form-step" data-step="7" hidden>
+            <legend id="step7-legend">
+              ¿Hay algo más que quieras contarnos?
+              <span class="field-optional">(opcional)</span>
+            </legend>
+            <div class="field">
+              <textarea
+                id="comentarios"
+                name="comentarios"
+                aria-labelledby="step7-legend"
+                rows="4"
+              ></textarea>
+            </div>
+          </fieldset>
+
+          <!-- 8. Contacto: email/teléfono -->
+          <fieldset class="form-step" data-step="8" hidden>
+            <legend id="step8-legend">¿Cómo podemos contactarte?</legend>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" autocomplete="tel" />
+            </div>
+            <p class="field-hint">Indica al menos uno de los dos.</p>
+            <p class="form-error" role="alert"></p>
+          </fieldset>
+
+          <!-- 9. Aceptación de políticas -->
+          <fieldset class="form-step" data-step="9" hidden>
+            <legend id="step9-legend">Para terminar</legend>
+            <label class="checkbox-field">
+              <input type="checkbox" id="acepto-politica" name="acepto_politica" value="Sí" />
+              <span
+                >Acepto las <a href="politicas.html">políticas de privacidad</a> de
+                CrecentIA.</span
+              >
+            </label>
+            <p class="form-error" role="alert"></p>
+          </fieldset>
+
+          <div class="wizard-nav">
+            <button type="button" id="wizard-prev" class="btn btn--ghost" disabled>
+              Anterior
+            </button>
+            <button type="submit" id="wizard-next" class="btn btn--accent">Siguiente</button>
+          </div>
+
+          <p id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></p>
+
+          <!--
+            Web3Forms: sustituye "TU_ACCESS_KEY_WEB3FORMS" por tu Access Key real,
+            gratis en https://web3forms.com (solo hace falta un email para generarla).
+          -->
+          <input type="hidden" name="access_key" value="TU_ACCESS_KEY_WEB3FORMS" />
+          <input type="hidden" name="subject" value="Nuevo contacto desde crecentiadigital.com" />
+          <input
+            type="checkbox"
+            name="botcheck"
+            class="honeypot"
+            tabindex="-1"
+            autocomplete="off"
+          />
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="site-logo">CrecentIA</p>
+        <p>Agencia de digitalización e IA para pymes y emprendedores.</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <p class="site-footer__heading">Navegación</p>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="soluciones.html">Soluciones</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__contact">
+        <p class="site-footer__heading">Contacto</p>
+        <p>
+          <a href="tel:+34623992984">+34 623 99 29 84</a>
+          <a href="mailto:info@crecentiadigital.com">info@crecentiadigital.com</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>&copy; 2026 CrecentIA. Todos los derechos reservados.</p>
+      <a href="politicas.html">Política de privacidad</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=8" defer></script>
+  <script src="assets/js/contact-wizard.js?v=8" defer></script>
+  <script type="module" src="assets/js/scene/globe-scene.js?v=8"></script>
+</body>
+</html>

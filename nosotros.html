@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre Nosotros — CrecentIA</title>
+  <meta
+    name="description"
+    content="Conoce cómo trabaja CrecentIA: un equipo colaborativo y versátil, conectado globalmente, comprometido con la formación continua y los resultados reales."
+  />
+  <link rel="canonical" href="https://crecentiadigital.com/nosotros.html" />
+  <meta name="theme-color" content="#04060d" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CrecentIA" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:url" content="https://crecentiadigital.com/nosotros.html" />
+  <meta property="og:title" content="Sobre Nosotros — CrecentIA" />
+  <meta
+    property="og:description"
+    content="Conoce cómo trabaja CrecentIA: un equipo colaborativo y versátil, conectado globalmente, comprometido con la formación continua y los resultados reales."
+  />
+  <meta name="twitter:card" content="summary" />
+
+  <link
+    rel="preload"
+    href="assets/fonts/outfit-variable-latin.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  />
+  <link
+    rel="preload"
+    href="assets/fonts/dmsans-variable-latin.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  />
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=8" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <!-- Escena 3D: globo terráqueo + constelaciones (decorativo) -->
+  <canvas
+    id="globe-canvas"
+    class="scene-canvas"
+    data-scene="globe"
+    data-dots="assets/data/globe-dots.json"
+    aria-hidden="true"
+  ></canvas>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="CrecentIA — Inicio"
+        >CrecentIA<small>Crecimiento y digitalización</small></a
+      >
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Navegación principal">
+        <ul class="primary-nav__list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="soluciones.html">Soluciones</a></li>
+          <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO CON GLOBO -->
+    <section class="hero section">
+      <div class="container hero--globe">
+        <div class="hero__content">
+          <p class="eyebrow">Nosotros</p>
+          <h1>Tecnología con propósito.<br /><span class="text-gradient">Impacto real.</span></h1>
+          <p class="hero__subtitle">
+            En CrecentIA ayudamos a empresas y personas a crecer mediante la tecnología,
+            la innovación y el compromiso con un futuro más digital, humano y sostenible.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--accent" href="contacto.html">Agendar sesión estratégica</a>
+            <a class="btn btn--outline" href="soluciones.html">Ver soluciones</a>
+          </div>
+          <p class="hero__hint" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            Haz scroll: el mundo gira contigo
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS / CÓMO TRABAJAMOS -->
+    <section class="container section" aria-label="Quiénes somos y cómo trabajamos">
+      <div class="services__grid reveal-stagger" style="margin-top: 0;">
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="8.5" cy="8" r="3" />
+              <path d="M2.5 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+              <circle cx="17" cy="9" r="2.5" />
+              <path d="M15.5 14c2.8.3 5 2.7 5 6" />
+            </svg>
+          </div>
+          <p class="eyebrow">Quiénes somos</p>
+          <h2>Tecnología, estrategia y ejecución real</h2>
+          <p>
+            Somos una consultora tecnológica especializada en automatización, inteligencia
+            artificial y soluciones digitales. Nos enfocamos en implementar mejoras reales
+            que impacten directamente en tu negocio.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1" />
+            </svg>
+          </div>
+          <p class="eyebrow">Cómo trabajamos</p>
+          <h2>Un equipo adaptado a cada proyecto</h2>
+          <p>
+            Cada empresa es diferente, por eso formamos el equipo ideal para cada proyecto.
+            Combinamos estrategia, tecnología y ejecución para ofrecer soluciones a medida
+            que generan resultados.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- RED Y VISIÓN GLOBAL + MAPA -->
+    <section class="container section" aria-labelledby="red-global-heading">
+      <div class="glass-panel reveal">
+        <div class="icon-ring">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3c2.8 2.6 4.2 5.6 4.2 9s-1.4 6.4-4.2 9c-2.8-2.6-4.2-5.6-4.2-9S9.2 5.6 12 3z" />
+          </svg>
+        </div>
+        <p class="eyebrow">Red y visión global</p>
+        <h2 id="red-global-heading">Conectados con el talento y la innovación</h2>
+        <p style="margin-top: 0.9rem;">
+          Contamos con una red de colaboradores y especialistas a nivel internacional.
+          Esto nos permite estar al día en las últimas tendencias y tecnologías para
+          aplicar soluciones actuales, eficientes y alineadas con el mercado.
+        </p>
+
+        <div class="world-map" data-dots="assets/data/globe-dots.json">
+          <canvas aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRIPLE IMPACTO -->
+    <section class="container section" aria-labelledby="compromiso-heading">
+      <p class="eyebrow">Nuestro compromiso</p>
+      <h2 id="compromiso-heading">Tecnología con triple impacto</h2>
+      <p style="margin-top: 0.9rem;">
+        No solo buscamos mejorar empresas, sino también generar un impacto positivo en el
+        entorno.
+      </p>
+
+      <div class="trust__grid reveal-stagger">
+        <article class="trust-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="3" y="7" width="18" height="13" rx="2" />
+              <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+            </svg>
+          </div>
+          <h3>Impacto empresarial</h3>
+          <p>
+            Ayudamos a empresas a ser más eficientes, rentables y competitivas mediante el
+            uso inteligente de la tecnología.
+          </p>
+        </article>
+
+        <article class="trust-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="8.5" cy="8" r="3" />
+              <path d="M2.5 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+              <circle cx="17" cy="9" r="2.5" />
+              <path d="M15.5 14c2.8.3 5 2.7 5 6" />
+            </svg>
+          </div>
+          <h3>Impacto social</h3>
+          <p>
+            Trabajamos para reducir la brecha digital y acercar la tecnología a quienes
+            más lo necesitan.
+          </p>
+        </article>
+
+        <article class="trust-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z" />
+            </svg>
+          </div>
+          <h3>Impacto humano</h3>
+          <p>
+            Apostamos por la formación, la claridad y el uso responsable de la tecnología
+            en las personas y equipos.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CÓMO TRABAJAMOS (detalle) -->
+    <section class="container section" aria-labelledby="como-trabajamos-heading">
+      <p class="eyebrow">Nuestra forma de trabajar</p>
+      <h2 id="como-trabajamos-heading">Colaboración, innovación y aprendizaje constante</h2>
+
+      <div class="trust__grid reveal-stagger">
+        <article class="trust-card">
+          <h3>A medida para cada proyecto</h3>
+          <p>
+            Según las necesidades de cada cliente, reunimos al equipo más adecuado para
+            cada proyecto, garantizando experiencia, creatividad y soluciones a medida que
+            impulsan resultados reales.
+          </p>
+        </article>
+
+        <article class="trust-card">
+          <h3>Conexión global</h3>
+          <p>
+            Contamos con una amplia red de contactos a nivel mundial gracias a la
+            participación activa de nuestro CEO en grupos de networking con presencia
+            global, lo que nos mantiene conectados con el talento y las tendencias más
+            innovadoras del sector.
+          </p>
+        </article>
+
+        <article class="trust-card">
+          <h3>Aprendizaje constante</h3>
+          <p>
+            Nos formamos día a día, comprometidos con la evolución constante y el
+            aprendizaje continuo.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FILOSOFÍA -->
+    <section class="container section" aria-labelledby="filosofia-heading">
+      <div class="glass-panel reveal">
+        <div class="icon-ring">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" />
+            <path d="M9 12l2 2 4-4" />
+          </svg>
+        </div>
+        <p class="eyebrow">Nuestra filosofía</p>
+        <h2 id="filosofia-heading">Sin humo. Sin promesas vacías.</h2>
+        <p style="margin-top: 0.9rem;">
+          Trabajamos con transparencia, rapidez y enfoque en resultados reales.
+          Explicamos cada paso, implementamos soluciones y acompañamos a nuestros
+          clientes en todo el proceso.
+        </p>
+
+        <blockquote class="pull-quote">
+          <p>
+            «He conocido CrecentIA hace poco y ha sido todo un descubrimiento. Ante un
+            problema grave, me atendieron sin complicaciones, lo resolvieron en pocos días y
+            con gran profesionalidad, a un precio muy competitivo.»
+          </p>
+          <footer>Ernesto Tomé <span>Abogado</span></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="container section">
+      <div class="glass-panel cta-banner reveal">
+        <div class="cta-banner__text">
+          <h2>¿Quieres mejorar cómo funciona tu empresa?</h2>
+          <p>Podemos analizar tu caso y proponerte soluciones reales desde el primer momento.</p>
+        </div>
+        <a class="btn btn--accent" href="contacto.html">Agendar sesión estratégica →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="site-logo">CrecentIA</p>
+        <p>Agencia de digitalización e IA para pymes y emprendedores.</p>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <p class="site-footer__heading">Navegación</p>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="soluciones.html">Soluciones</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__contact">
+        <p class="site-footer__heading">Contacto</p>
+        <p>
+          <a href="tel:+34623992984">+34 623 99 29 84</a>
+          <a href="mailto:info@crecentiadigital.com">info@crecentiadigital.com</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>&copy; 2026 CrecentIA. Todos los derechos reservados.</p>
+      <a href="politicas.html">Política de privacidad</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=8" defer></script>
+  <script src="assets/js/scene/world-map.js?v=8" defer></script>
+  <script type="module" src="assets/js/scene/globe-scene.js?v=8"></script>
+</body>
+</html>
