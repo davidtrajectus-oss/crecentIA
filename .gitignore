@@ -1,0 +1,18 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración local de herramientas
+.claude/
+.vscode/
+.idea/
+
+# Dependencias / temporales
+node_modules/
+*.log
+*.tmp
+
+# NOTA: crecentia-deploy.zip SÍ se versiona a propósito,
+# para que quien reciba el repositorio pueda subirlo a Hostinger
+# sin tener que generarlo. Se regenera con ./crear-deploy-zip.sh
